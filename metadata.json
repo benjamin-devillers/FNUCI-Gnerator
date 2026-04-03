@@ -1,0 +1,5 @@
+{
+  "name": "FNUCI Generator",
+  "description": "Générateur de QR codes et d'identifiants FNUCI pour Auvray Security.",
+  "requestFramePermissions": []
+}
